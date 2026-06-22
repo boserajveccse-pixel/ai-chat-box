@@ -1,0 +1,150 @@
+=== Candidate 1 ===
+Name: Arun Kumar
+Email: arun.kumar@example.com
+Phone: 9876543210
+Role Applied: React Developer
+Experience: 2 years
+Location: Chennai
+
+Summary:
+Frontend developer with 2 years of experience building responsive web applications using React.js, JavaScript, HTML, CSS, Material UI, and REST API integration.
+
+Skills:
+React.js, JavaScript, HTML5, CSS3, Material UI, Bootstrap, Git, REST API, Axios, Redux basics, Form validation
+
+Projects:
+1. E-Commerce Dashboard
+- Built product listing, cart, checkout, login, and admin dashboard using React.js.
+- Integrated REST APIs using Axios.
+- Implemented form validation and reusable components.
+
+2. Support Ticket UI
+- Created ticket list, ticket details page, status update dropdown, and search filters.
+- Used Material UI tables and modals.
+
+Education:
+B.Sc Computer Science
+
+Shortlisting Notes:
+Strong match for frontend React developer role.
+
+
+=== Candidate 2 ===
+Name: Priya Sharma
+Email: priya.sharma@example.com
+Phone: 9876501234
+Role Applied: Data Analyst / Power BI Developer
+Experience: 1.5 years
+Location: Coimbatore
+
+Summary:
+Data analyst with experience in Power BI dashboards, DAX measures, SQL queries, Excel reporting, and data cleaning using Power Query.
+
+Skills:
+Power BI, DAX, Power Query, SQL, Excel, Data Modeling, Dashboard Design, KPI Cards, Slicers, Drill-through, Row-level Security basics
+
+Projects:
+1. Manufacturing OEE Dashboard
+- Created OEE, loss percentage, planned vs actual production dashboard.
+- Built DAX measures for OEE, Loss %, GAP %, and Available Time.
+- Added slicers for Area, Line, Machine, Shift Date, and Part.
+
+2. Sales Performance Report
+- Created monthly sales trend, region-wise sales, and product contribution visuals.
+
+Education:
+B.Com Computer Applications
+
+Shortlisting Notes:
+Strong match for Power BI / Data Analyst role.
+
+
+=== Candidate 3 ===
+Name: Naveen Raj
+Email: naveen.raj@example.com
+Phone: 9988776655
+Role Applied: Backend Developer
+Experience: 3 years
+Location: Bangalore
+
+Summary:
+Backend developer with experience in Python, FastAPI, PostgreSQL, Redis, Docker, REST API development, and authentication systems.
+
+Skills:
+Python, FastAPI, Flask, PostgreSQL, Redis, Docker, REST API, JWT Authentication, SQLAlchemy, Git, Linux
+
+Projects:
+1. API Gateway Service
+- Developed REST APIs using FastAPI.
+- Implemented JWT authentication and role-based access.
+- Connected PostgreSQL database and Redis cache.
+
+2. Resume Screening API
+- Built resume upload API and candidate search endpoint.
+- Used Python libraries for text extraction from PDF resumes.
+
+Education:
+B.Tech Information Technology
+
+Shortlisting Notes:
+Strong match for backend Python/FastAPI role.
+
+
+=== Candidate 4 ===
+Name: Meena R
+Email: meena.r@example.com
+Phone: 9123456789
+Role Applied: QA Tester
+Experience: 1 year
+Location: Madurai
+
+Summary:
+QA tester with manual testing experience in web applications, API testing, test case writing, bug reporting, regression testing, and Postman.
+
+Skills:
+Manual Testing, Functional Testing, Regression Testing, API Testing, Postman, Test Cases, Bug Reports, Jira, SQL basics
+
+Projects:
+1. Tenant Management API Testing
+- Tested tenant create/update APIs.
+- Reported validation bugs for phone number and missing required fields.
+- Prepared positive and negative test cases.
+
+2. E-Commerce Web Testing
+- Tested login, product search, cart, checkout, and payment flows.
+
+Education:
+BCA
+
+Shortlisting Notes:
+Good match for manual QA or API testing fresher/junior role.
+
+
+=== Candidate 5 ===
+Name: Karthik S
+Email: karthik.s@example.com
+Phone: 9000012345
+Role Applied: Full Stack Developer
+Experience: 2.5 years
+Location: Chennai
+
+Summary:
+Full stack developer with experience in React.js, Node.js, Express.js, MongoDB, REST APIs, authentication, and deployment basics.
+
+Skills:
+React.js, Node.js, Express.js, MongoDB, JavaScript, HTML, CSS, REST API, JWT, Git, Bootstrap, Tailwind CSS
+
+Projects:
+1. MailSync Hub
+- Built unified inbox dashboard integrating Gmail and Outlook UI.
+- Created backend APIs using Node.js and Express.
+- Implemented OAuth flow and mail syncing logic.
+
+2. Matrimony Web Application
+- Developed landing page, login overlay, profile cards, filters, and admin pages.
+
+Education:
+B.E Computer Science
+
+Shortlisting Notes:
+Strong match for MERN stack / full stack developer role.

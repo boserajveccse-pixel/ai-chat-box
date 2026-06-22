@@ -1,0 +1,81 @@
+SupportMind AI - Sample Knowledge Base
+
+1. Payment Deducted but Order Not Created
+Issue:
+Customer says the payment amount was deducted from their bank account, but the order was not created in the system.
+
+Resolution:
+First, apologize to the customer for the inconvenience. Ask the customer to share the transaction ID, payment date, registered email/mobile number, and screenshot of the payment confirmation. Check the payment gateway dashboard and internal order database. If payment is successful but the order is not created, manually create the order or escalate to the technical/payment team. If the payment failed or is pending, inform the customer that the amount will usually be refunded automatically within 5 to 7 working days.
+
+Suggested Reply:
+We are sorry for the inconvenience. Please share your transaction ID and payment screenshot. Our team will verify the payment status and update you. If the amount was deducted and the order was not created, we will either create the order manually or initiate the refund process.
+
+2. Login OTP Not Received
+Issue:
+Customer is not receiving OTP while trying to log in.
+
+Resolution:
+Ask the customer to check whether the entered mobile number or email address is correct. Ask them to check spam/junk folder if OTP is sent by email. If mobile OTP is not received, ask the customer to wait for 2 minutes and retry. If the issue continues, check SMS gateway status and verify whether the number is blocked or invalid.
+
+Suggested Reply:
+Please check whether your mobile number/email is entered correctly. Wait for a few minutes and try again. If the OTP is still not received, we will verify the OTP service and help you log in.
+
+3. Wrong Product Delivered
+Issue:
+Customer received a different product from what they ordered.
+
+Resolution:
+Ask the customer to share the order ID, product photo, invoice photo, and package image. Verify the order details in the system. If the delivered product is wrong, create a replacement request or return request based on company policy.
+
+Suggested Reply:
+We are sorry for the wrong delivery. Please share your order ID and photos of the product and package. We will verify the details and arrange a replacement or return as per policy.
+
+4. Refund Not Received
+Issue:
+Customer says refund was initiated but not credited to bank account.
+
+Resolution:
+Check refund status in payment gateway and order system. If refund is processed successfully, share the refund reference number with the customer. Inform the customer that refunds may take 5 to 7 working days depending on bank processing time. If refund failed, reinitiate refund or escalate to finance/payment team.
+
+Suggested Reply:
+Your refund status will be checked with our payment team. If the refund is already processed, we will share the reference number. Please note that bank processing may take 5 to 7 working days.
+
+5. Order Delivery Delayed
+Issue:
+Customer says order is not delivered within expected time.
+
+Resolution:
+Check courier tracking status. If shipment is in transit, share tracking details with the customer. If shipment is stuck or lost, escalate to logistics team and provide a new expected delivery date. If required, offer replacement or refund based on policy.
+
+Suggested Reply:
+We apologize for the delay. We are checking the shipment status with our logistics partner. We will update you with the latest tracking details and expected delivery time.
+
+6. Account Blocked
+Issue:
+Customer says their account is blocked or suspended.
+
+Resolution:
+Verify customer account status in admin panel. Check whether the account was blocked due to suspicious activity, policy violation, or multiple failed login attempts. If blocked by mistake, unblock after verification. If policy violation exists, explain the reason politely.
+
+Suggested Reply:
+We will verify your account status. Please share your registered email or mobile number. If your account was blocked by mistake, we will help reactivate it after verification.
+
+7. Unable to Upload Document
+Issue:
+Customer cannot upload PDF, image, or document in the portal.
+
+Resolution:
+Ask the customer to check file size and file format. Supported formats are PDF, JPG, PNG, and TXT depending on the feature. Ask the customer to rename the file without special characters and try again. If issue continues, ask for screenshot and browser details.
+
+Suggested Reply:
+Please check whether the file format and size are supported. Rename the file without special characters and try uploading again. If the issue continues, share a screenshot so we can check further.
+
+8. Duplicate Ticket Created
+Issue:
+Customer created multiple tickets for the same issue.
+
+Resolution:
+Check the ticket history. Merge duplicate tickets if system supports it or close duplicates with a note. Continue communication in the latest or main ticket only.
+
+Suggested Reply:
+We found duplicate tickets for the same issue. To avoid confusion, we will continue updates in one ticket and close the duplicate ticket.
